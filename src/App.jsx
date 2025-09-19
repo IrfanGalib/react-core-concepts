@@ -1,5 +1,11 @@
 import "./counter";
 import "./App.css";
+import Users from "./Users";
+import {Suspense} from 'react'
+
+const fetchUsers = fetch("https://jsonplaceholder.typicode.com/posts#");
+.then(res => res.json())
+
 
 function App() {
   function handleClick() {
@@ -18,6 +24,12 @@ function App() {
   return (
     <>
       <h3>Vite + React</h3>
+
+  <Suspense fallback ={
+    <h3>Loading...</h3>
+  } >
+    <Users fetchUsers = {fetchUsers}></Users>
+  </Suspense>
 
       <Counter></Counter>
 

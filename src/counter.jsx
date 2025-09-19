@@ -5,7 +5,7 @@ export default function Counter() {
 
   const handleAdd = () => {
     const newCount = count + 1;
-    wwwwwwwwwwwww;
+
     setCount(newCount);
     // console.log("Add Button Clicked");
   };
